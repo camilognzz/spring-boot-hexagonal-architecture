@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Laptop Pro 14",
+    "description": "Laptop de alto rendimiento para desarrollo y diseño",
+    "price": 5200.00,
+    "image": "laptop-pro-14.png"
+  },
+  {
+    "name": "Mouse Inalámbrico",
+    "description": "Mouse ergonómico con conexión Bluetooth",
+    "price": 120.50,
+    "image": "mouse-inalambrico.png"
+  },
+  {
+    "name": "Teclado Mecánico",
+    "description": "Teclado mecánico con switches rojos",
+    "price": 350.99,
+    "image": "teclado-mecanico.png"
+  },
+  {
+    "name": "Monitor 27\"",
+    "description": "Monitor IPS Full HD de 27 pulgadas",
+    "price": 980.00,
+    "image": "monitor-27.png"
+  },
+  {
+    "name": "Auriculares Gamer",
+    "description": "Auriculares con sonido envolvente 7.1",
+    "price": 260.75,
+    "image": "auriculares-gamer.png"
+  },
+  {
+    "name": "Disco SSD 1TB",
+    "description": "Disco sólido SSD NVMe de 1TB",
+    "price": 450.00,
+    "image": "ssd-1tb.png"
+  },
+  {
+    "name": "Webcam HD",
+    "description": "Cámara web HD para videollamadas",
+    "price": 180.00,
+    "image": "webcam-hd.png"
+  },
+  {
+    "name": "Base Refrigerante",
+    "description": "Base refrigerante para portátil con ventiladores",
+    "price": 95.99,
+    "image": "base-refrigerante.png"
+  },
+  {
+    "name": "Router WiFi 6",
+    "description": "Router inalámbrico WiFi 6 de alta velocidad",
+    "price": 620.00,
+    "image": "router-wifi6.png"
+  },
+  {
+    "name": "Tablet 10\"",
+    "description": "Tablet de 10 pulgadas para uso multimedia",
+    "price": 1100.00,
+    "image": "tablet-10.png"
+  },
+  {
+    "name": "Impresora Láser",
+    "description": "Impresora láser monocromática para oficina",
+    "price": 890.00,
+    "image": "impresora-laser.png"
+  },
+  {
+    "name": "Silla Ergonómica",
+    "description": "Silla ergonómica con soporte lumbar",
+    "price": 760.00,
+    "image": "silla-ergonomica.png"
+  },
+  {
+    "name": "Disco Duro Externo 2TB",
+    "description": "Disco duro externo USB 3.0 de 2TB",
+    "price": 390.00,
+    "image": "hdd-externo-2tb.png"
+  },
+  {
+    "name": "Memoria RAM 16GB",
+    "description": "Memoria RAM DDR4 de 16GB",
+    "price": 280.00,
+    "image": "ram-16gb.png"
+  },
+  {
+    "name": "Cargador USB-C",
+    "description": "Cargador rápido USB-C de 65W",
+    "price": 110.00,
+    "image": "cargador-usbc.png"
+  },
+  {
+    "name": "Smartwatch",
+    "description": "Reloj inteligente con monitoreo de salud",
+    "price": 850.00,
+    "image": "smartwatch.png"
+  },
+  {
+    "name": "Altavoz Bluetooth",
+    "description": "Altavoz portátil Bluetooth resistente al agua",
+    "price": 230.00,
+    "image": "altavoz-bluetooth.png"
+  },
+  {
+    "name": "Micrófono USB",
+    "description": "Micrófono USB para streaming y podcast",
+    "price": 340.00,
+    "image": "microfono-usb.png"
+  },
+  {
+    "name": "Cámara de Seguridad",
+    "description": "Cámara IP de seguridad con visión nocturna",
+    "price": 410.00,
+    "image": "camara-seguridad.png"
+  },
+  {
+    "name": "Hub USB",
+    "description": "Hub USB con 4 puertos de alta velocidad",
+    "price": 75.00,
+    "image": "hub-usb.png"
+  }
+]
